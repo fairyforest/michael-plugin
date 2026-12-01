@@ -1,0 +1,12 @@
+{
+  "name": "mi-marketplace",
+  "owner": {
+    "name": "fairyforest"
+  },
+  "plugins": [
+    {
+      "name": "mi-plugin",
+      "source": "./"
+    }
+  ]
+}
